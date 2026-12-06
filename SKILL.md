@@ -2,12 +2,19 @@
 name: smart-tv-tuneup
 description: "Use when a smart TV is slow (tele lenta, TV lenta), shows bloatware or ads, or the user wants to debloat, clean up or speed up an Android TV or Google TV (TCL, Hisense), tune an LG webOS or Samsung Tizen set, choose or install a launcher without replacing the factory Home, work over ADB, SDB or webOS SSH, close ADB when finished, or recover a TV that stopped responding after changes; also use when the user asks whether debloating really makes a TV faster or why their TV lags."
 metadata:
-  version: "0.2.1"
+  version: "0.2.2"
 ---
 
 # smart-tv-tuneup
 
 This skill is a procedure for you, the agent, to execute: do not summarize it or hand it to the user as a guide. Smart TV tuning without root. On Android TV/Google TV you clean it up and can change the Home; on LG webOS and Samsung Tizen you only install a launcher as an app, which does **not** replace the factory Home. Android changes are reverted with a record saved before touching anything.
+
+## What this skill can do (at a glance)
+
+If a user asks what this skill does before starting, explain it in plain terms:
+- **Android TV / Google TV (no root):** identify model and firmware read-only, back up packages and baseline metrics, disable bloatware safely in small reversible batches (`pm disable-user --user 0`), optionally swap the Home launcher, measure before/after performance and close ADB cleanly.
+- **LG webOS & Samsung Tizen (no root):** install a clean launcher as a regular app via Developer Mode (without replacing the factory Home or removing system bloatware).
+- **Recovery & safety:** step-by-step recovery ladder if a TV misbehaves, and explicit refusal to root, flash firmware or touch unsupported platforms (Fire TV, Roku, VIDAA, older Orsay Samsung).
 
 ## How to apply it
 
