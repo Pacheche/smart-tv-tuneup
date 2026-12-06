@@ -2,7 +2,7 @@
 name: smart-tv-tuneup
 description: "Use when a smart TV is slow (tele lenta, TV lenta), shows bloatware or ads, or the user wants to debloat, clean up or speed up an Android TV or Google TV (TCL, Hisense), tune an LG webOS or Samsung Tizen set, choose or install a launcher without replacing the factory Home, work over ADB, SDB or webOS SSH, close ADB when finished, or recover a TV that stopped responding after changes; also use when the user asks whether debloating really makes a TV faster or why their TV lags."
 metadata:
-  version: "0.2.2"
+  version: "0.2.3"
 ---
 
 # smart-tv-tuneup
@@ -19,7 +19,7 @@ If a user asks what this skill does before starting, explain it in plain terms:
 ## How to apply it
 
 - Paths are relative to the folder of this `SKILL.md`. Python: `py` on Windows, `python3` everywhere else.
-- Run the scripts and commands yourself. Ask the user only for what the TV requires: enabling debugging, accepting prompts, pressing the remote or giving you the IP.
+- Run the scripts and commands yourself. Whenever key details are missing (TV IP, brand/platform, which apps the owner actually uses, or whether they want a new Home launcher), guide the user step by step in plain, non-technical language with concrete numbered choices and a **(Recommended)** default so anyone can follow along safely without guessing. Ask the user only for what the TV requires: enabling debugging, accepting prompts, pressing the remote or giving you the IP.
 - Read `references/` as you need it: the one for the detected platform, `performance.md` to measure and `recovery.md` for any failure.
 - Ask for approval before the first change. If a rule or a script stops you, stop and explain why: do not look for another way.
 - Without a terminal or access to the TV network, give the user the steps and do not take anything for granted until they confirm the result.
